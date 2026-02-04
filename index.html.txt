@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A Respectful Question</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(#f7f3ee, #eae2d6);
+    text-align: center;
+    padding: 30px;
+    color: #3b3b3b;
+}
+.box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+h1 {
+    font-size: 22px;
+}
+input {
+    padding: 10px;
+    width: 80%;
+    margin-top: 10px;
+}
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    background: #8b7d6b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+.hidden {
+    display: none;
+}
+.dua {
+    font-style: italic;
+    margin-top: 20px;
+    color: #6b5b4b;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="login">
+    <h1>Private Access</h1>
+    <p>Please enter the password</p>
+    <input type="password" id="pass">
+    <br>
+    <button onclick="check()">Enter</button>
+</div>
+
+<div class="box hidden" id="content">
+    <h1>Assalamu Alaikum Dr. Zainab Ilyas 🌙</h1>
+
+    <p>
+        This message is written with respect, sincerity, and Allah as witness.
+    </p>
+
+    <p>
+        <b>“Aur Allah har niyat ko jaanta hai.”</b>
+    </p>
+
+    <p>
+        I believe simplicity is beautiful —  
+        and sincerity matters more than words.
+    </p>
+
+    <p>
+        Zindagi mein kuch faislay dil se kiye jaate hain,  
+        lekin dua ke saath.
+    </p>
+
+    <p>
+        I would be honored to know —
+        <br><br>
+        <b>Would you consider walking a halal journey with me,  
+        if Allah wills?</b>
+    </p>
+
+    <div class="dua">
+        “Ya Allah, agar yeh rishta hamare liye behtar hai  
+        toh asaan farma, aur agar nahi, toh dil ko sakoon de.”
+    </div>
+</div>
+
+<script>
+function check() {
+    var p = document.getElementById("pass").value;
+    if (p === "123") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("content").style.display = "block";
+    } else {
+        alert("Incorrect password");
+    }
+}
+</script>
+
+</body>
+</html>
